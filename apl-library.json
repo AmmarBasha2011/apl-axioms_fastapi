@@ -2,7 +2,7 @@
   "name": "axioms_fastapi",
   "package": "axioms-fastapi",
   "version": "1.0.0",
-  "title": "مكتبة axioms_fastapi — مكتبة axioms_fastapi للغة APL للغة APL",
+  "title": "مكتبة axioms_fastapi للغة APL",
   "description": "مكتبة axioms_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة axioms_fastapi.",
   "entry": "axioms_fastapi_funcs.py",
   "license": "PSF-2.0",
